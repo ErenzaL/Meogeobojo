@@ -63,5 +63,17 @@ supabase/.temp/
 /dist/
 
 /.vscode/
-/docs/
+# Local working notes stay private; only the README screenshots are tracked.
+/docs/*
+!/docs/screenshots/
 /design_references/
+
+# Build caches and local environments that must never be committed
+/android/build/
+/android/app/build/
+venv/
+.venv/
+# Signing material (Android keys are already covered by android/.gitignore)
+*.p12
+*.mobileprovision
+*.keystore

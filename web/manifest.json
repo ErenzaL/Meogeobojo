@@ -3,7 +3,7 @@
     "short_name": "먹어보조",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#FFFFFF",
+    "background_color": "#FDF6E4",
     "theme_color": "#FFCA80",
     "description": "대학생을 위한 캠퍼스 맛집 가이드",
     "orientation": "any",
